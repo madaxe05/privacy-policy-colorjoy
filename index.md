@@ -121,6 +121,4 @@ Questions about this policy or about ColorJoy:
 ---
 
 *This document describes ColorJoy version 1.0.0. It is provided as an accurate
-description of the app's behaviour and is not legal advice; if you are
-publishing commercially or in a regulated market, consider having a lawyer
-review it.*
+description of the app's behaviour and is not legal advice*
