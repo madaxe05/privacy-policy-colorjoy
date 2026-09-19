@@ -1,6 +1,6 @@
 # Privacy Policy for ColorJoy
 
-**Last updated: 3 September 2026**
+**Last updated: 20 September 2026**
 
 ColorJoy is a drawing and colouring app for children, published by Dhungel's.
 
@@ -26,7 +26,7 @@ ColorJoy requests internet access for exactly one purpose: to load the optional 
 
 ## Reminders (notifications)
 
-ColorJoy can show an optional daily reminder notification inviting your child back to create. This is scheduled entirely on your device — no server is involved, nothing is sent anywhere, and it can be turned off at any time in Settings. Android requires a notification permission and a permission to re-schedule the reminder after your device restarts; both are used solely for this on-device reminder.
+ColorJoy can show optional reminder notifications inviting your child back to create. There are at most two per week (Wednesday and Saturday, in the late afternoon) and never two on the same day. They are scheduled entirely on your device — no server is involved, nothing is sent anywhere, and they can be turned off at any time in Settings. Android requires a notification permission and a permission to re-schedule the reminders after your device restarts; both are used solely for these on-device reminders.
 
 ## What is stored on your device
 
@@ -53,7 +53,15 @@ If you never use these features, nothing ever leaves the device.
 
 ColorJoy shows exactly one type of ad: a short, optional rewarded video, shown only if a child chooses to tap for it, to earn bonus in-app stars. There are no banner ads, no interstitial ads, and no ads anywhere else in the app. A grown-up can turn this off entirely in Parent Zone.
 
-This ad is served using Google's Mobile Ads SDK (AdMob). Because ColorJoy is a children's app, every ad request is flagged as child-directed: ColorJoy does not collect or transmit an advertising ID, and ads are not personalised or behaviourally targeted. Loading the ad requires a basic network request (which inherently includes technical information like IP address, handled by Google for serving and fraud-prevention purposes only), but no profile is built and no persistent identifier is collected by ColorJoy.
+This ad is served using Google's Mobile Ads SDK (AdMob). Because ColorJoy is a children's app, every ad request is flagged as child-directed and as coming from a user under the age of consent: ColorJoy does not collect or transmit an advertising ID, and ads are not personalised or behaviourally targeted. Loading the ad requires a basic network request (which inherently includes technical information like IP address, handled by Google for serving and fraud-prevention purposes only), but no profile is built and no persistent identifier is collected by ColorJoy.
+
+### Consent
+
+Where local law requires it — the European Economic Area, the United Kingdom, and the US states with comparable privacy laws — ColorJoy asks for your choice before any ad is requested, using Google's User Messaging Platform. The consent message appears the first time the app runs and is resolved before the advertising SDK makes any request.
+
+If consent is declined, or the message cannot be shown for any reason, ColorJoy simply does not request an ad. Nothing else in the app changes: every colouring page, drawing tool, game, lesson and story remains fully available, because none of them use the network.
+
+Where that consent applies, you can change your answer at any time from **Parent Zone → Privacy choices**. Outside those regions no consent message is shown, and that option is not displayed.
 
 ColorJoy contains no in-app purchases. The stars and unlockables in the app are earned by playing (or, optionally, by watching a rewarded ad) and cost no real money. Children cannot spend anything.
 
@@ -70,7 +78,8 @@ The Parent Zone is behind a simple arithmetic question, so that settings and dat
 - Delete individual artwork from the gallery.
 - Delete all artwork from the Parent Zone.
 - Clear the child's name by saving an empty name in the Parent Zone.
-- Turn off the rewarded ad and/or the daily reminder in Settings or Parent Zone.
+- Turn off the rewarded ad and/or the weekly reminders in Settings or Parent Zone.
+- Change or withdraw your advertising consent from Parent Zone → Privacy choices, where that consent applies.
 - Remove everything by uninstalling the app.
 
 ## Third-party components
@@ -89,4 +98,4 @@ dhungel9814@gmail.com
 
 ---
 
-*This document describes ColorJoy version 1.0.0 (build 2) and later, until next updated. It is provided as an accurate description of the app's behaviour and is not legal advice.*
+*This document describes ColorJoy version 1.2.0 (build 8) and later, until next updated. It is provided as an accurate description of the app's behaviour and is not legal advice.*
