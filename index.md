@@ -56,7 +56,7 @@ If you never use these features, nothing ever leaves the device.
 ColorJoy shows exactly one type of ad: a short, optional rewarded video, shown only if a child taps a button labelled "Watch Ad" and then confirms. It can be used to:
 
 - earn a few bonus in-app stars;
-- unlock an item in the in-app shop (a brush, colours, stickers, a colouring book and similar) instead of spending stars — an unlock takes several ads, between 5 and 10 depending on the item, and progress toward it is kept on the device;
+- unlock an item in the in-app shop (a brush, colours, stickers, a colouring book, a mascot friend or outfit, and similar) instead of spending stars — an unlock takes several ads, between 5 and 10 depending on the item, and progress toward it is kept on the device;
 - carry on a round of the Mascot Dash game once, instead of starting again.
 
 Every one of these can also be reached without any ad: stars are earned by colouring and playing, shop items can be bought with those stars, and a game can always be restarted for free. At most 12 ads can be watched in one day. There are no banner ads, no interstitial ads, no ads that play by themselves, and no ads anywhere else in the app. A grown-up can turn ads off entirely in Parent Zone.
