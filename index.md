@@ -1,6 +1,6 @@
 # Privacy Policy for ColorJoy
 
-**Last updated: 29 November 2026**
+**Last updated: 30 November 2026**
 
 ColorJoy is a drawing and colouring app for children, published by Dhungel's.
 
@@ -50,6 +50,9 @@ These are the only ways anything can leave your device:
 3. **Watching a rewarded ad.** If a grown-up allows it, a child can choose to watch a short video ad (see below). It only happens when a clearly labelled "Watch Ad" button is deliberately tapped and then confirmed.
 4. **Anonymous usage statistics and crash reports.** Sent automatically in the background, as described in the next two sections. They contain no personal information.
 5. **ColorJoy Premium.** The app checks with Google Play (through RevenueCat) whether Premium is active, and handles a purchase if a grown-up makes one.
+6. **Rating the app.** Now and then ColorJoy asks whether you enjoy the app. If you tap the happy face, Google Play's own rating window (or the ColorJoy page in the Play Store) opens. Any rating or review is handled entirely by Google Play under Google's terms; ColorJoy sends nothing and never sees what you write.
+7. **Our YouTube channel.** Occasionally ColorJoy offers a link to the ColorJoy YouTube channel. Nothing happens unless the link is tapped; it then opens the YouTube app or website, which is run by Google under its own terms and privacy policy. ColorJoy passes no information to YouTube. Grown-ups may wish to supervise YouTube use.
+8. **Sending us feedback.** The feedback option in the Parent Zone opens your own email app with a draft addressed to us. Nothing is sent unless you send that email yourself, and only what you choose to write is included.
 
 Apart from these, nothing leaves the device.
 
